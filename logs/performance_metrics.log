@@ -1,0 +1,340 @@
+2026-02-09 11:51:47,824 - Knowledge - INFO - Created shared MongoDB connection pool
+2026-02-09 11:51:48,143 - Knowledge - INFO - Starting Knowledge Graph processing with 20 threads
+2026-02-09 11:51:48,301 - Knowledge - INFO - Initial configuration: chunk_size=65536, max_cache_size=500
+2026-02-09 11:51:48,518 - Knowledge - INFO - Knowledge Graph concurrency configuration: workers=20, max_batch_size=10, max_concurrent_llm_calls=50
+2026-02-09 11:51:50,077 - Knowledge - INFO - 🔍 _load_persisted_knowledge called - checking for Redis optimization
+2026-02-09 11:51:50,273 - Knowledge - WARNING - ❌ load_from_redis method not found - Redis support not attached
+2026-02-09 11:51:50,431 - Knowledge - INFO - load persisted knowledge: begin
+2026-02-09 11:51:50,629 - Knowledge - INFO - Loaded 0 files from persisted knowledge
+2026-02-09 11:51:50,827 - Knowledge - INFO - load persisted knowledge: end
+2026-02-09 11:51:50,982 - Knowledge - WARNING - No persisted knowledge found. Files will be queued during start()
+2026-02-09 11:51:51,168 - Knowledge - INFO - Redis support added with prefix knowledge:b68270m:
+2026-02-09 11:51:51,438 - Knowledge - INFO - Starting knowledge initialization for ID: Q2SBuD-b68270m
+2026-02-09 11:51:51,603 - Knowledge - INFO - 🔍 Checking Redis for build_id: b68270m
+2026-02-09 11:51:51,759 - Knowledge - INFO - 🔍 Full session ID: Q2SBuD-b68270m
+2026-02-09 11:51:51,937 - Knowledge - INFO - 🔍 Redis prefix will be: knowledge:b68270m:
+2026-02-09 11:51:52,095 - Knowledge - INFO - 🔍 Using attached load_from_redis() method
+2026-02-09 11:51:52,288 - Knowledge - INFO - 🔍 Attempting to load knowledge from Redis...
+2026-02-09 11:51:52,437 - Knowledge - INFO - 🔍 Using derived instance_id for Redis lookup: b68270m
+2026-02-09 11:51:52,610 - Knowledge - WARNING - ❌ No Redis cache found
+2026-02-09 11:51:52,808 - Knowledge - INFO - 📁 Loading knowledge from disk...
+2026-02-09 11:51:53,032 - Knowledge - INFO - load persisted docinfo: begin
+2026-02-09 11:51:53,191 - Knowledge - INFO - load persisted docinfo: end
+2026-02-09 11:51:53,380 - Knowledge - INFO - 🔍 _load_persisted_knowledge called - checking for Redis optimization
+2026-02-09 11:51:53,545 - Knowledge - INFO - ✅ load_from_redis method found - attempting Redis load
+2026-02-09 11:51:53,719 - Knowledge - INFO - 🔍 Attempting to load knowledge from Redis...
+2026-02-09 11:51:53,905 - Knowledge - INFO - 🔍 Using derived instance_id for Redis lookup: b68270m
+2026-02-09 11:51:54,086 - Knowledge - WARNING - ❌ No Redis cache found
+2026-02-09 11:51:54,310 - Knowledge - INFO - ❌ Redis load returned False - falling back to file loading
+2026-02-09 11:51:54,512 - Knowledge - INFO - load persisted knowledge: begin
+2026-02-09 11:51:54,696 - Knowledge - INFO - Loaded 0 files from persisted knowledge
+2026-02-09 11:51:54,878 - Knowledge - INFO - load persisted knowledge: end
+2026-02-09 11:51:55,021 - Knowledge - INFO - 📁 Disk load complete in 2.03s
+2026-02-09 11:51:55,172 - Knowledge - INFO - Populating ingest queue with source files...
+2026-02-09 11:51:55,404 - Knowledge - INFO - Added 51 files from /app/data/T0015/318044/b68270m/uno-318044 to ingest queue
+2026-02-09 11:51:55,558 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 159, Duration: 0ms
+2026-02-09 11:51:55,714 - Knowledge - INFO - Worker kw1 created using shared MongoDB connection pool
+2026-02-09 11:51:55,905 - Knowledge - INFO - knowledge worker kw1 start
+2026-02-09 11:51:55,906 - Knowledge - INFO - Worker kw2 created using shared MongoDB connection pool
+2026-02-09 11:51:56,074 - Knowledge - INFO - [kw1] Queue=51, InProgress=0, PendingWorkers=0/1, Completed=0/51 (0.0%)
+2026-02-09 11:51:56,145 - Knowledge - INFO - knowledge worker kw2 start
+2026-02-09 11:51:56,145 - Knowledge - INFO - Worker kw3 created using shared MongoDB connection pool
+2026-02-09 11:51:56,278 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=51, active_workers=0/2
+2026-02-09 11:51:56,379 - Knowledge - INFO - [kw2] Queue=51, InProgress=0, PendingWorkers=0/2, Completed=0/51 (0.0%)
+2026-02-09 11:51:56,462 - Knowledge - INFO - knowledge worker kw3 start
+2026-02-09 11:51:56,463 - Knowledge - INFO - Worker kw4 created using shared MongoDB connection pool
+2026-02-09 11:51:56,551 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/pages/home.tsx
+2026-02-09 11:51:56,633 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=51, active_workers=1/3
+2026-02-09 11:51:56,726 - Knowledge - INFO - [kw3] Queue=47, InProgress=0, PendingWorkers=1/3, Completed=0/51 (0.0%)
+2026-02-09 11:51:56,819 - Knowledge - INFO - knowledge worker kw4 start
+2026-02-09 11:51:56,819 - Knowledge - INFO - Worker kw5 created using shared MongoDB connection pool
+2026-02-09 11:51:56,932 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/pages/won.tsx
+2026-02-09 11:51:56,998 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/components/modals/start.tsx
+2026-02-09 11:51:57,102 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=47, active_workers=2/4
+2026-02-09 11:51:57,172 - Knowledge - INFO - [kw4] Queue=43, InProgress=0, PendingWorkers=2/4, Completed=0/51 (0.0%)
+2026-02-09 11:51:57,251 - Knowledge - INFO - knowledge worker kw5 start
+2026-02-09 11:51:57,251 - Knowledge - INFO - Worker kw6 created using shared MongoDB connection pool
+2026-02-09 11:51:57,330 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/pages/won.tsx (ext=.tsx, size=712)
+2026-02-09 11:51:57,407 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/components/modals/confirm.tsx
+2026-02-09 11:51:57,494 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/components/avatar.tsx
+2026-02-09 11:51:57,587 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=43, active_workers=3/5
+2026-02-09 11:51:57,690 - Knowledge - INFO - [kw5] Queue=39, InProgress=0, PendingWorkers=3/5, Completed=0/51 (0.0%)
+2026-02-09 11:51:57,779 - Knowledge - INFO - knowledge worker kw6 start
+2026-02-09 11:51:57,779 - Knowledge - INFO - Worker kw7 created using shared MongoDB connection pool
+2026-02-09 11:51:57,886 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/pages/play.tsx
+2026-02-09 11:51:57,973 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/components/modals/confirm.tsx (ext=.tsx, size=892)
+2026-02-09 11:51:58,065 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/components/avatar.tsx (ext=.tsx, size=879)
+2026-02-09 11:51:58,144 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/components/input.tsx
+2026-02-09 11:51:58,225 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=39, active_workers=4/6
+2026-02-09 11:51:58,366 - Knowledge - INFO - [kw6] Queue=35, InProgress=0, PendingWorkers=4/6, Completed=0/51 (0.0%)
+2026-02-09 11:51:58,420 - Knowledge - INFO - knowledge worker kw7 start
+2026-02-09 11:51:58,420 - Knowledge - INFO - Worker kw8 created using shared MongoDB connection pool
+2026-02-09 11:51:58,507 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/styles/global.css
+2026-02-09 11:51:58,619 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/components/menus/info.tsx
+2026-02-09 11:51:58,693 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/components/footer.tsx
+2026-02-09 11:51:58,807 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/components/input.tsx (ext=.tsx, size=722)
+2026-02-09 11:51:58,896 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/components/game.tsx
+2026-02-09 11:51:59,014 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=35, active_workers=5/7
+2026-02-09 11:51:59,109 - Knowledge - INFO - [kw7] Queue=31, InProgress=0, PendingWorkers=5/7, Completed=0/51 (0.0%)
+2026-02-09 11:51:59,191 - Knowledge - INFO - knowledge worker kw8 start
+2026-02-09 11:51:59,192 - Knowledge - INFO - Worker kw9 created using shared MongoDB connection pool
+2026-02-09 11:51:59,299 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/styles/global.css (ext=.css, size=748)
+2026-02-09 11:51:59,432 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/components/menus/info.tsx (ext=.tsx, size=1243)
+2026-02-09 11:51:59,521 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/components/footer.tsx (ext=.tsx, size=244)
+2026-02-09 11:51:59,603 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/components/cards/blank.tsx
+2026-02-09 11:51:59,683 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/config/server.ts
+2026-02-09 11:51:59,761 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/app.tsx
+2026-02-09 11:51:59,845 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=31, active_workers=6/8
+2026-02-09 11:51:59,927 - Knowledge - INFO - [kw8] Queue=27, InProgress=0, PendingWorkers=6/8, Completed=0/51 (0.0%)
+2026-02-09 11:52:00,030 - Knowledge - INFO - knowledge worker kw9 start
+2026-02-09 11:52:00,031 - Knowledge - INFO - Worker kw10 created using shared MongoDB connection pool
+2026-02-09 11:52:00,134 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/pages/home.tsx (small file (2136 bytes))
+2026-02-09 11:52:00,213 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/components/loader.tsx
+2026-02-09 11:52:00,300 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/components/header.tsx
+2026-02-09 11:52:00,397 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/components/cards/blank.tsx (ext=.tsx, size=610)
+2026-02-09 11:52:00,483 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/config/server.ts (ext=.ts, size=190)
+2026-02-09 11:52:00,560 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/app.tsx (ext=.tsx, size=1086)
+2026-02-09 11:52:00,641 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/types/ws.ts
+2026-02-09 11:52:00,726 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=27, active_workers=7/9
+2026-02-09 11:52:00,846 - Knowledge - INFO - [kw9] Queue=23, InProgress=0, PendingWorkers=7/9, Completed=0/51 (0.0%)
+2026-02-09 11:52:00,931 - Knowledge - INFO - knowledge worker kw10 start
+2026-02-09 11:52:00,932 - Knowledge - INFO - Worker kw11 created using shared MongoDB connection pool
+2026-02-09 11:52:01,111 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/components/loader.tsx (ext=.tsx, size=388)
+2026-02-09 11:52:01,202 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/components/header.tsx (ext=.tsx, size=990)
+2026-02-09 11:52:01,273 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/components/cards/stack.tsx
+2026-02-09 11:52:01,368 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/config/web.ts
+2026-02-09 11:52:01,487 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/vite-env.d.ts
+2026-02-09 11:52:01,559 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/types/ws.ts (ext=.ts, size=730)
+2026-02-09 11:52:01,681 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/lib/socket.ts
+2026-02-09 11:52:01,751 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=23, active_workers=8/10
+2026-02-09 11:52:01,841 - Knowledge - INFO - [kw10] Queue=19, InProgress=0, PendingWorkers=8/10, Completed=0/51 (0.0%)
+2026-02-09 11:52:02,222 - Knowledge - INFO - knowledge worker kw11 start
+2026-02-09 11:52:02,222 - Knowledge - INFO - Worker kw12 created using shared MongoDB connection pool
+2026-02-09 11:52:02,312 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/components/modals/start.tsx (small file (3018 bytes))
+2026-02-09 11:52:02,391 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/components/errors/root.tsx
+2026-02-09 11:52:02,503 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/components/cards/stack.tsx (ext=.tsx, size=783)
+2026-02-09 11:52:02,583 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/config/web.ts (ext=.ts, size=127)
+2026-02-09 11:52:02,662 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/vite-env.d.ts (ext=.ts, size=38)
+2026-02-09 11:52:02,744 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/types/game.ts
+2026-02-09 11:52:02,894 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/lib/socket.ts (ext=.ts, size=203)
+2026-02-09 11:52:02,973 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/318044/b68270m/uno-318044/web/tailwind.config.cjs
+2026-02-09 11:52:03,075 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=19, active_workers=9/11
+2026-02-09 11:52:03,145 - Knowledge - INFO - [kw11] Queue=15, InProgress=0, PendingWorkers=9/11, Completed=0/51 (0.0%)
+2026-02-09 11:52:03,243 - Knowledge - INFO - knowledge worker kw12 start
+2026-02-09 11:52:03,243 - Knowledge - INFO - Worker kw13 created using shared MongoDB connection pool
+2026-02-09 11:52:03,362 - Knowledge - INFO - Processing batch of 4 files
+2026-02-09 11:52:03,402 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/components/errors/root.tsx (ext=.tsx, size=628)
+2026-02-09 11:52:03,501 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/components/cards/uno.tsx
+2026-02-09 11:52:03,572 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/config/game.ts
+2026-02-09 11:52:03,648 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/types/routes.ts
+2026-02-09 11:52:03,718 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/types/game.ts (ext=.ts, size=636)
+2026-02-09 11:52:03,808 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/lib/api.ts
+2026-02-09 11:52:03,929 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/tailwind.config.cjs (ext=.cjs, size=235)
+2026-02-09 11:52:04,027 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/318044/b68270m/uno-318044/web/tsconfig.json
+2026-02-09 11:52:04,123 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=15, active_workers=10/12
+2026-02-09 11:52:04,258 - Knowledge - INFO - [kw12] Queue=11, InProgress=0, PendingWorkers=10/12, Completed=4/51 (7.8%)
+2026-02-09 11:52:04,365 - Knowledge - INFO - knowledge worker kw13 start
+2026-02-09 11:52:04,371 - Knowledge - INFO - Worker kw14 created using shared MongoDB connection pool
+2026-02-09 11:52:04,482 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/components/modals/start.tsx
+2026-02-09 11:52:04,586 - Knowledge - INFO - Processing batch of 4 files
+2026-02-09 11:52:04,658 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/components/cards/uno.tsx (ext=.tsx, size=1256)
+2026-02-09 11:52:04,743 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/config/game.ts (ext=.ts, size=338)
+2026-02-09 11:52:04,860 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/types/routes.ts (ext=.ts, size=71)
+2026-02-09 11:52:04,944 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/lib/image.ts
+2026-02-09 11:52:05,063 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/lib/api.ts (ext=.ts, size=563)
+2026-02-09 11:52:05,143 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/318044/b68270m/uno-318044/web/vite.config.ts
+2026-02-09 11:52:05,235 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/tsconfig.json (ext=.json, size=559)
+2026-02-09 11:52:05,315 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/318044/b68270m/uno-318044/web/public/manifest.json
+2026-02-09 11:52:05,395 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=11, active_workers=11/13
+2026-02-09 11:52:05,495 - Knowledge - INFO - [kw13] Queue=7, InProgress=0, PendingWorkers=11/13, Completed=8/51 (15.7%)
+2026-02-09 11:52:05,577 - Knowledge - INFO - knowledge worker kw14 start
+2026-02-09 11:52:05,577 - Knowledge - INFO - Worker kw15 created using shared MongoDB connection pool
+2026-02-09 11:52:05,656 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/components/modals/confirm.tsx
+2026-02-09 11:52:05,777 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/components/avatar.tsx
+2026-02-09 11:52:05,915 - Knowledge - INFO - Processing batch of 4 files
+2026-02-09 11:52:06,098 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/types/api.ts
+2026-02-09 11:52:06,217 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/lib/image.ts (ext=.ts, size=862)
+2026-02-09 11:52:06,323 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/318044/b68270m/uno-318044/web/package.json
+2026-02-09 11:52:06,396 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/vite.config.ts (ext=.ts, size=166)
+2026-02-09 11:52:06,506 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/318044/b68270m/uno-318044/web/index.html
+2026-02-09 11:52:06,599 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/public/manifest.json (ext=.json, size=621)
+2026-02-09 11:52:06,705 - Knowledge - INFO - Worker kw12 processing /app/data/T0015/318044/b68270m/uno-318044/server/core/uno.py
+2026-02-09 11:52:06,839 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=7, active_workers=12/14
+2026-02-09 11:52:06,925 - Knowledge - INFO - [kw14] Queue=3, InProgress=0, PendingWorkers=12/14, Completed=12/51 (23.5%)
+2026-02-09 11:52:07,003 - Knowledge - INFO - knowledge worker kw15 start
+2026-02-09 11:52:07,004 - Knowledge - INFO - Worker kw16 created using shared MongoDB connection pool
+2026-02-09 11:52:07,112 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/components/menus/info.tsx
+2026-02-09 11:52:07,215 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/components/footer.tsx
+2026-02-09 11:52:07,291 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/components/input.tsx
+2026-02-09 11:52:07,420 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/types/api.ts (ext=.ts, size=82)
+2026-02-09 11:52:07,476 - Knowledge - INFO - [LLM_CALL] Completed: play.tsx:chunk1, Duration: 6449ms, PromptTokens: 3432, CompletionTokens: 406, Cost: $0.00051
+2026-02-09 11:52:07,504 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/318044/b68270m/uno-318044/web/src/lib/state.ts
+2026-02-09 11:52:07,602 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/package.json (ext=.json, size=1015)
+2026-02-09 11:52:07,686 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/318044/b68270m/uno-318044/web/postcss.config.cjs
+2026-02-09 11:52:07,782 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/index.html (ext=.html, size=1324)
+2026-02-09 11:52:07,857 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/318044/b68270m/uno-318044/README.md
+2026-02-09 11:52:07,953 - Knowledge - INFO - Worker kw12 processing /app/data/T0015/318044/b68270m/uno-318044/server/tests/test_uno.py
+2026-02-09 11:52:08,175 - Knowledge - INFO - Batch sizing: calculated=3, max_allowed=10, queue=3, active_workers=13/15
+2026-02-09 11:52:08,349 - Knowledge - INFO - knowledge worker kw16 start
+2026-02-09 11:52:08,349 - Knowledge - INFO - Worker kw17 created using shared MongoDB connection pool
+2026-02-09 11:52:08,429 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/components/loader.tsx
+2026-02-09 11:52:08,509 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/components/header.tsx
+2026-02-09 11:52:08,624 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/components/cards/blank.tsx
+2026-02-09 11:52:08,789 - Knowledge - INFO - done ingest for /app/data/T0015/318044/b68270m/uno-318044/web/src/pages/play.tsx
+2026-02-09 11:52:08,790 - Knowledge - INFO - Worker kw13 processing /app/data/T0015/318044/b68270m/uno-318044/server/lib/parser.py
+2026-02-09 11:52:08,791 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 286, Duration: 0ms
+2026-02-09 11:52:08,889 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/src/lib/state.ts (ext=.ts, size=356)
+2026-02-09 11:52:08,977 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/318044/b68270m/uno-318044/web/pnpm-lock.yaml
+2026-02-09 11:52:09,083 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/postcss.config.cjs (ext=.cjs, size=83)
+2026-02-09 11:52:09,166 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/318044/b68270m/uno-318044/web/public/worker.js
+2026-02-09 11:52:09,252 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/README.md (ext=.md, size=911)
+2026-02-09 11:52:09,349 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/server/tests/test_uno.py (ext=.py, size=120)
+2026-02-09 11:52:09,687 - Knowledge - INFO - knowledge worker kw17 start
+2026-02-09 11:52:09,687 - Knowledge - INFO - Worker kw18 created using shared MongoDB connection pool
+2026-02-09 11:52:09,879 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/components/errors/root.tsx
+2026-02-09 11:52:10,003 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/components/cards/stack.tsx
+2026-02-09 11:52:10,210 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/server/lib/parser.py (ext=.py, size=868)
+2026-02-09 11:52:10,310 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 1520ms
+2026-02-09 11:52:10,481 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/pnpm-lock.yaml (ext=.yaml, size=52266)
+2026-02-09 11:52:10,557 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/318044/b68270m/uno-318044/web/tsconfig.node.json
+2026-02-09 11:52:10,633 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/public/worker.js (ext=.js, size=1032)
+2026-02-09 11:52:10,720 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/318044/b68270m/uno-318044/server/app.py
+2026-02-09 11:52:10,791 - Knowledge - INFO - Worker kw12 processing /app/data/T0015/318044/b68270m/uno-318044/server/lib/env.py
+2026-02-09 11:52:10,960 - Knowledge - INFO - knowledge worker kw18 start
+2026-02-09 11:52:10,971 - Knowledge - INFO - Worker kw19 created using shared MongoDB connection pool
+2026-02-09 11:52:11,197 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/components/cards/uno.tsx
+2026-02-09 11:52:11,258 - Knowledge - INFO - Worker kw13 processing /app/data/T0015/318044/b68270m/uno-318044/server/lib/events.py
+2026-02-09 11:52:11,337 - Knowledge - INFO - Progress: 23.5% | Files: 16/51 | Rate: 0.78 files/sec | Queue: 0
+2026-02-09 11:52:11,341 - Knowledge - INFO - [LLM_CALL] Completed: game.tsx:chunk1, Duration: 5349ms, PromptTokens: 2886, CompletionTokens: 278, Cost: $0.00040
+2026-02-09 11:52:11,550 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/tsconfig.node.json (ext=.json, size=184)
+2026-02-09 11:52:11,666 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/318044/b68270m/uno-318044/web/public/robots.txt
+2026-02-09 11:52:11,758 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/318044/b68270m/uno-318044/server/requirements.txt
+2026-02-09 11:52:11,851 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/server/lib/env.py (ext=.py, size=188)
+2026-02-09 11:52:12,019 - Knowledge - INFO - knowledge worker kw19 start
+2026-02-09 11:52:12,022 - Knowledge - INFO - Worker kw20 created using shared MongoDB connection pool
+2026-02-09 11:52:12,186 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/server/lib/events.py (ext=.py, size=244)
+2026-02-09 11:52:12,343 - Knowledge - INFO - done ingest for /app/data/T0015/318044/b68270m/uno-318044/web/src/components/game.tsx
+2026-02-09 11:52:12,348 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 270, Duration: 3ms
+2026-02-09 11:52:12,512 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/web/public/robots.txt (ext=.txt, size=37)
+2026-02-09 11:52:12,608 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/server/requirements.txt (ext=.txt, size=100)
+2026-02-09 11:52:12,690 - Knowledge - INFO - Worker kw12 processing /app/data/T0015/318044/b68270m/uno-318044/server/lib/state.py
+2026-02-09 11:52:12,844 - Knowledge - INFO - knowledge worker kw20 start
+2026-02-09 11:52:12,913 - Knowledge - INFO - Worker kw13 processing /app/data/T0015/318044/b68270m/uno-318044/server/lib/notification.py
+2026-02-09 11:52:13,134 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 790ms
+2026-02-09 11:52:13,628 - Knowledge - INFO - Fast-tracked /app/data/T0015/318044/b68270m/uno-318044/server/lib/notification.py (ext=.py, size=767)
+2026-02-09 11:52:13,725 - Knowledge - INFO - Progress: 31.4% | Files: 26/51 | Rate: 1.10 files/sec | Queue: 0
+2026-02-09 11:52:13,783 - Knowledge - INFO - Processing batch of 4 files
+2026-02-09 11:52:13,783 - Knowledge - INFO - Processing batch of 4 files
+2026-02-09 11:52:13,786 - Knowledge - INFO - Processing batch of 4 files
+2026-02-09 11:52:13,787 - Knowledge - INFO - Processing batch of 4 files
+2026-02-09 11:52:13,789 - Knowledge - INFO - Processing batch of 4 files
+2026-02-09 11:52:13,793 - Knowledge - INFO - Processing batch of 4 files
+2026-02-09 11:52:13,809 - Knowledge - INFO - Processing batch of 4 files
+2026-02-09 11:52:13,865 - Knowledge - INFO - Processing batch of 3 files
+2026-02-09 11:52:13,984 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/tsconfig.json
+2026-02-09 11:52:14,073 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/pages/home.tsx
+2026-02-09 11:52:14,160 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/tailwind.config.cjs
+2026-02-09 11:52:14,270 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/lib/socket.ts
+2026-02-09 11:52:14,365 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/app.tsx
+2026-02-09 11:52:14,454 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/types/ws.ts
+2026-02-09 11:52:14,529 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/components/game.tsx
+2026-02-09 11:52:14,615 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/server/lib/parser.py
+2026-02-09 11:52:14,699 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/index.html
+2026-02-09 11:52:14,778 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/pages/won.tsx
+2026-02-09 11:52:14,899 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/vite.config.ts
+2026-02-09 11:52:14,975 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/lib/api.ts
+2026-02-09 11:52:15,053 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/vite-env.d.ts
+2026-02-09 11:52:15,176 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/types/game.ts
+2026-02-09 11:52:15,289 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/config/server.ts
+2026-02-09 11:52:15,369 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/server/lib/events.py
+2026-02-09 11:52:15,480 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/public/worker.js
+2026-02-09 11:52:15,568 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/pages/play.tsx
+2026-02-09 11:52:15,654 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/postcss.config.cjs
+2026-02-09 11:52:15,741 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/package.json
+2026-02-09 11:52:15,852 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/types/routes.ts
+2026-02-09 11:52:15,959 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/lib/image.ts
+2026-02-09 11:52:16,037 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/config/web.ts
+2026-02-09 11:52:16,147 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/server/lib/notification.py
+2026-02-09 11:52:16,215 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/public/robots.txt
+2026-02-09 11:52:16,300 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/styles/global.css
+2026-02-09 11:52:16,386 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/tsconfig.node.json
+2026-02-09 11:52:16,507 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/pnpm-lock.yaml
+2026-02-09 11:52:16,616 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/types/api.ts
+2026-02-09 11:52:16,705 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/lib/state.ts
+2026-02-09 11:52:16,787 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/src/config/game.ts
+2026-02-09 11:52:17,647 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 270, Duration: 0ms
+2026-02-09 11:52:17,851 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 203ms
+2026-02-09 11:52:18,057 - Knowledge - INFO - Progress: 84.3% | Files: 43/51 | Rate: 1.45 files/sec | Queue: 0
+2026-02-09 11:52:22,284 - Knowledge - INFO - [LLM_CALL] Completed: app.py:chunk1, Duration: 8554ms, PromptTokens: 3388, CompletionTokens: 682, Cost: $0.00061
+2026-02-09 11:52:22,499 - Knowledge - INFO - done ingest for /app/data/T0015/318044/b68270m/uno-318044/server/app.py
+2026-02-09 11:52:22,772 - Knowledge - INFO - [LLM_CALL] Completed: state.py:chunk1, Duration: 7437ms, PromptTokens: 2388, CompletionTokens: 574, Cost: $0.00047
+2026-02-09 11:52:22,964 - Knowledge - INFO - done ingest for /app/data/T0015/318044/b68270m/uno-318044/server/lib/state.py
+2026-02-09 11:52:22,977 - Knowledge - INFO - Processing batch of 4 files
+2026-02-09 11:52:23,313 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/web/public/manifest.json
+2026-02-09 11:52:23,494 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/README.md
+2026-02-09 11:52:23,655 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/server/app.py
+2026-02-09 11:52:23,874 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/server/requirements.txt
+2026-02-09 11:52:24,325 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 271, Duration: 0ms
+2026-02-09 11:52:24,514 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 189ms
+2026-02-09 11:52:24,677 - Knowledge - INFO - Progress: 92.2% | Files: 47/51 | Rate: 1.29 files/sec | Queue: 0
+2026-02-09 11:52:25,253 - Knowledge - INFO - [LLM_CALL] Completed: uno.py:chunk1, Duration: 11522ms, PromptTokens: 4008, CompletionTokens: 795, Cost: $0.00072
+2026-02-09 11:52:25,410 - Knowledge - INFO - done ingest for /app/data/T0015/318044/b68270m/uno-318044/server/core/uno.py
+2026-02-09 11:52:25,597 - Knowledge - INFO - Processing batch of 4 files
+2026-02-09 11:52:25,833 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/server/core/uno.py
+2026-02-09 11:52:26,001 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/server/tests/test_uno.py
+2026-02-09 11:52:26,216 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/server/lib/env.py
+2026-02-09 11:52:26,416 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/318044/b68270m/uno-318044/server/lib/state.py
+2026-02-09 11:52:26,852 - Knowledge - INFO - Knowledge creation complete
+2026-02-09 11:52:27,023 - Knowledge - INFO - ==================================================
+2026-02-09 11:52:27,168 - Knowledge - INFO - KNOWLEDGE GRAPH GENERATION PERFORMANCE SUMMARY
+2026-02-09 11:52:27,320 - Knowledge - INFO - ==================================================
+2026-02-09 11:52:27,493 - Knowledge - INFO - Total processing time: 39.20 seconds (0.65 minutes)
+2026-02-09 11:52:27,656 - Knowledge - INFO - Files processed: 0
+2026-02-09 11:52:27,857 - Knowledge - INFO - Processing rate: 0.00 files/second
+2026-02-09 11:52:28,021 - Knowledge - INFO - 
+[TIME_BREAKDOWN]
+2026-02-09 11:52:28,230 - Knowledge - INFO - File Reading: 0.00s (0.0%)
+2026-02-09 11:52:28,390 - Knowledge - INFO - LLM Processing: 39.31s (100.3%)
+2026-02-09 11:52:28,545 - Knowledge - INFO - MongoDB Operations: 0.00s (0.0%)
+2026-02-09 11:52:28,706 - Knowledge - INFO - Redis Operations: 0.00s (0.0%)
+2026-02-09 11:52:28,881 - Knowledge - INFO - WebSocket Communication: 2.71s (6.9%)
+2026-02-09 11:52:29,072 - Knowledge - INFO - 
+[LLM_STATS]
+2026-02-09 11:52:29,252 - Knowledge - INFO - Total LLM calls: 5
+2026-02-09 11:52:29,435 - Knowledge - INFO - Average LLM response time: 7862ms
+2026-02-09 11:52:29,626 - Knowledge - INFO - Average prompt tokens: 3220.4
+2026-02-09 11:52:29,815 - Knowledge - INFO - Average completion tokens: 547.0
+2026-02-09 11:52:30,022 - Knowledge - INFO - Total prompt tokens: 16102
+2026-02-09 11:52:30,183 - Knowledge - INFO - Total completion tokens: 2735
+2026-02-09 11:52:30,340 - Knowledge - INFO - Total LLM cost: $0.0027
+2026-02-09 11:52:30,492 - Knowledge - INFO - 
+[DATABASE_STATS]
+2026-02-09 11:52:30,647 - Knowledge - INFO - MongoDB operations: 0
+2026-02-09 11:52:30,853 - Knowledge - INFO - Redis operations: 0
+2026-02-09 11:52:30,993 - Knowledge - INFO - 
+[COMMUNICATION_STATS]
+2026-02-09 11:52:31,169 - Knowledge - INFO - WebSocket messages sent: 9
+2026-02-09 11:52:31,340 - Knowledge - INFO - Average message size: 139.6 bytes
+2026-02-09 11:52:31,540 - Knowledge - INFO - 
+[WORKER_STATS]
+2026-02-09 11:52:31,742 - Knowledge - INFO - 
+[FILE_TYPE_STATS]
+2026-02-09 11:52:31,937 - Knowledge - INFO - 
+[SLOWEST_FILES]
+2026-02-09 11:52:32,109 - Knowledge - INFO - ==================================================
+2026-02-09 11:52:32,332 - Knowledge - INFO - ==================================================
+2026-02-09 11:52:32,550 - Knowledge - INFO - KNOWLEDGE GRAPH GENERATION PERFORMANCE SUMMARY
+2026-02-09 11:52:32,718 - Knowledge - INFO - ==================================================
+2026-02-09 11:52:32,913 - Knowledge - INFO - Total processing time: 44.55 seconds (0.74 minutes)
+2026-02-09 11:52:33,116 - Knowledge - INFO - Files processed: 51 of 51
+2026-02-09 11:52:33,345 - Knowledge - INFO - Processing rate: 1.14 files/second
+2026-02-09 11:52:33,503 - Knowledge - INFO - WebSocket messages sent: 4
+2026-02-09 11:52:33,664 - Knowledge - INFO - MongoDB operations: 51
+2026-02-09 11:52:33,880 - Knowledge - INFO - Average MongoDB ops per file: 1.00
+2026-02-09 11:52:34,069 - Knowledge - INFO - LLM costs: $0.0027
+2026-02-09 11:52:34,272 - Knowledge - INFO - Prompt tokens: 16102
+2026-02-09 11:52:34,473 - Knowledge - INFO - Completion tokens: 2735
+2026-02-09 11:52:34,656 - Knowledge - INFO - Updating org costs, total cost: 0.0027041999999999995
+2026-02-09 11:52:35,936 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 268, Duration: 0ms
+2026-02-09 11:52:36,111 - Knowledge - INFO - Saving knowledge to Redis...
+2026-02-09 11:52:36,319 - Knowledge - INFO - Knowledge saved to Redis successfully
